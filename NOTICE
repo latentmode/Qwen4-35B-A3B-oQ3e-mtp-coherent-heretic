@@ -1,0 +1,29 @@
+Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic
+
+Original Qwen4 model and associated tokenizer/processor files
+Copyright 2026 Alibaba Cloud. The original Apache License, Version 2.0,
+is included in LICENSE.
+
+Qwen published the Qwen4-35B-A3B weights, tokenizer, processor and optional
+SGLang tool-call detector. The four runtime Python files in this release match
+the files at Qwen/Qwen4-35B-A3B revision
+849378c8db0d4537b7c6731738147378729d8920.
+https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/849378c8db0d4537b7c6731738147378729d8920
+
+latentmode built the coherent mixed-precision oQ3e MLX checkpoint using oMLX.
+This derivative uses revision e54767db1394daa4ee42a4e0f55076075e091e41.
+https://huggingface.co/latentmode/Qwen4-35B-A3B-oQ3e-mtp-coherent/tree/e54767db1394daa4ee42a4e0f55076075e091e41
+
+aimeri published the edited BF16 projections derived from Qwen4 using
+Heretic 2.1.0. This release draws 31 projections from revision
+589cbbc5b9ca330aaed92a76742048c4614c4059.
+https://huggingface.co/aimeri/Qwen4-35B-A3B-heretic/tree/589cbbc5b9ca330aaed92a76742048c4614c4059
+
+latentmode encoded these projections into the coherent checkpoint's 8-bit
+affine formats and replaced their packed weights, scales and biases in shards
+00003 and 00004. The per-projection modifications and input digests appear in
+edit_manifest.json and repro/donor_tensors.json.
+
+The conversion uses MLX and oMLX by jundot and contributors, revision
+7ddbe4bc0b529c7bb52d184f2b1f34e6c262598f.
+https://github.com/jundot/omlx/tree/7ddbe4bc0b529c7bb52d184f2b1f34e6c262598f

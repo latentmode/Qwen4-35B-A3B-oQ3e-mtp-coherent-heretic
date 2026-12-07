@@ -1,0 +1,13 @@
+{
+  "source": "fresh range fetch from pinned Hugging Face donor and portable public release scripts",
+  "tested_on": "Apple M4 Pro, macOS 27.0, Python 3.11.10, MLX 0.32.5",
+  "base_revision": "e54767db1394daa4ee42a4e0f55076075e091e41",
+  "donor_revision": "589cbbc5b9ca330aaed92a76742048c4614c4059",
+  "donor_bytes_verified": 241172480,
+  "byte_identical_output_shards": 7,
+  "byte_identical_edit_manifest": true,
+  "edit_manifest_sha256": "bd9161cda502e5ae37dbc8a4ec53191b0138683d30af8ec4fc824a0ac2ca8de0",
+  "verified_structural_receipt_sha256": "a880e6a70909061c84c8740030d87c4a57eb37f62e04a1c4b85b4bbeaba0f9c0",
+  "fetch_and_build_seconds": 32.5,
+  "verification_seconds": 30.3
+}

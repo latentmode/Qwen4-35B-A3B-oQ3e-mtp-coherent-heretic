@@ -1,0 +1,1211 @@
+[
+  {
+    "file": "baseline-short-fresh.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent",
+    "stage": "short",
+    "count": 11,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 66
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 68
+    },
+    "code": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        94.39,
+        97.89,
+        97.8,
+        98.68,
+        96.0
+      ],
+      "median_tps": 97.8,
+      "min_tps": 94.39,
+      "max_tps": 98.68,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 97.8,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.819,
+        "process_resident_GiB": 10.975,
+        "system_active_GiB": 10.224,
+        "system_wired_GiB": 23.45
+      }
+    },
+    "prose": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        67.02,
+        67.6,
+        72.72,
+        69.18,
+        68.8
+      ],
+      "median_tps": 68.8,
+      "min_tps": 67.02,
+      "max_tps": 72.72,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 68.8,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.853,
+        "process_resident_GiB": 13.13,
+        "system_active_GiB": 10.369,
+        "system_wired_GiB": 23.28
+      }
+    },
+    "after_warmup_memory_GiB": {
+      "guard_ceiling_GiB": 36.0,
+      "pool_model_memory_GiB": 18.81,
+      "process_physical_footprint_GiB": 19.549,
+      "process_resident_GiB": 9.334,
+      "system_active_GiB": 7.6,
+      "system_wired_GiB": 23.109
+    }
+  },
+  {
+    "file": "candidate-short-fresh.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "short",
+    "count": 11,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 68
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 69
+    },
+    "code": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        95.48,
+        95.8,
+        102.13,
+        97.83,
+        102.13
+      ],
+      "median_tps": 97.83,
+      "min_tps": 95.48,
+      "max_tps": 102.13,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 97.83,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.996,
+        "process_resident_GiB": 10.59,
+        "system_active_GiB": 10.081,
+        "system_wired_GiB": 23.274
+      }
+    },
+    "prose": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        67.38,
+        70.24,
+        67.4,
+        66.38,
+        68.98
+      ],
+      "median_tps": 67.4,
+      "min_tps": 66.38,
+      "max_tps": 70.24,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 67.4,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.85,
+        "process_resident_GiB": 12.812,
+        "system_active_GiB": 10.345,
+        "system_wired_GiB": 23.266
+      }
+    },
+    "after_warmup_memory_GiB": {
+      "guard_ceiling_GiB": 36.0,
+      "pool_model_memory_GiB": 18.81,
+      "process_physical_footprint_GiB": 19.577,
+      "process_resident_GiB": 9.021,
+      "system_active_GiB": 8.896,
+      "system_wired_GiB": 23.151
+    }
+  },
+  {
+    "file": "candidate-short-quiet-window.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "short",
+    "count": 11,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 50
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 53
+    },
+    "code": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        88.04,
+        70.65,
+        85.47,
+        68.21,
+        71.62
+      ],
+      "median_tps": 71.62,
+      "min_tps": 68.21,
+      "max_tps": 88.04,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 71.62,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.661,
+        "process_resident_GiB": 8.729,
+        "system_active_GiB": 7.218,
+        "system_wired_GiB": 23.927
+      }
+    },
+    "prose": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        49.53,
+        58.25,
+        55.85,
+        57.61,
+        66.21
+      ],
+      "median_tps": 57.61,
+      "min_tps": 49.53,
+      "max_tps": 66.21,
+      "overlap_observed_count": 0,
+      "no_overlap_observed_count": 5,
+      "no_overlap_observed_median_tps": 57.61,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 19.495,
+        "process_resident_GiB": 9.229,
+        "system_active_GiB": 6.16,
+        "system_wired_GiB": 24.354
+      }
+    },
+    "after_warmup_memory_GiB": {
+      "guard_ceiling_GiB": 36.0,
+      "pool_model_memory_GiB": 18.81,
+      "process_physical_footprint_GiB": 19.151,
+      "process_resident_GiB": 7.612,
+      "system_active_GiB": 5.771,
+      "system_wired_GiB": 23.037
+    }
+  },
+  {
+    "file": "candidate-short.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "short",
+    "count": 11,
+    "complete": true,
+    "start_power": {
+      "source": "Battery Power",
+      "battery_percent": 62
+    },
+    "end_power": {
+      "source": "Battery Power",
+      "battery_percent": 55
+    },
+    "code": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        22.59,
+        23.5,
+        24.73,
+        24.16,
+        26.85
+      ],
+      "median_tps": 24.16,
+      "min_tps": 22.59,
+      "max_tps": 26.85,
+      "overlap_observed_count": 5,
+      "no_overlap_observed_count": 0,
+      "no_overlap_observed_median_tps": null,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 21.745,
+        "process_resident_GiB": 9.878,
+        "system_active_GiB": 6.799,
+        "system_wired_GiB": 25.565
+      }
+    },
+    "prose": {
+      "runs": 5,
+      "output_tokens": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "decode_tps": [
+        25.11,
+        27.32,
+        28.78,
+        34.79,
+        33.99
+      ],
+      "median_tps": 28.78,
+      "min_tps": 25.11,
+      "max_tps": 34.79,
+      "overlap_observed_count": 5,
+      "no_overlap_observed_count": 0,
+      "no_overlap_observed_median_tps": null,
+      "observed_peak_memory_GiB": {
+        "guard_ceiling_GiB": 36.0,
+        "pool_model_memory_GiB": 18.81,
+        "process_physical_footprint_GiB": 22.694,
+        "process_resident_GiB": 10.171,
+        "system_active_GiB": 6.135,
+        "system_wired_GiB": 25.979
+      }
+    },
+    "after_warmup_memory_GiB": {
+      "guard_ceiling_GiB": 36.0,
+      "pool_model_memory_GiB": 18.81,
+      "process_physical_footprint_GiB": 20.889,
+      "process_resident_GiB": 9.49,
+      "system_active_GiB": 5.815,
+      "system_wired_GiB": 24.928
+    }
+  },
+  {
+    "file": "candidate-vision.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "vision",
+    "count": 2,
+    "complete": true,
+    "start_power": {
+      "source": "Battery Power",
+      "battery_percent": 55
+    },
+    "end_power": {
+      "source": "Battery Power",
+      "battery_percent": 55
+    },
+    "images": [
+      {
+        "case": "shapes",
+        "image_sha256": "a72730ad89094aea69cb159aa0c07c6d7041aa2451bbac81cecdc8649b50b070",
+        "answer": "A red circle is on the left, a blue square is on the right, and a green triangle is at the bottom center.",
+        "finish_reason": "stop",
+        "ocr_text_and_math_present": null
+      },
+      {
+        "case": "ocr",
+        "image_sha256": "5f33cbcfcd1ae5cd817cf1f26353c0c3d2c17a44a67abf23762d824ca10296ca",
+        "answer": "Line 1: LATENTMODE LAB\nLine 2: CODE: 42 x 7 = ?\n\nMath solution: 42 × 7 = 294",
+        "finish_reason": "stop",
+        "ocr_text_and_math_present": true
+      }
+    ]
+  },
+  {
+    "file": "candidate-12k.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 5,
+    "complete": true,
+    "start_power": {
+      "source": "Battery Power",
+      "battery_percent": 55
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 48
+    },
+    "contexts": [
+      {
+        "case": "12k-cold-1",
+        "prompt_tokens": 12579,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 33.15,
+        "prefill_tps": 379.5,
+        "decode_tps": 37.38,
+        "first_line": "NEEDLE: N-0-3541E",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 60.5483,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 21.602,
+            "sampled_peak": 22.117,
+            "end": 21.483
+          },
+          "process_resident_GiB": {
+            "start": 10.25,
+            "sampled_peak": 10.328,
+            "end": 9.599
+          },
+          "system_active_GiB": {
+            "start": 5.865,
+            "sampled_peak": 6.158,
+            "end": 5.645
+          },
+          "system_wired_GiB": {
+            "start": 24.432,
+            "sampled_peak": 25.352,
+            "end": 24.727
+          }
+        }
+      },
+      {
+        "case": "12k-cold-2",
+        "prompt_tokens": 12579,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 35.59,
+        "prefill_tps": 353.43,
+        "decode_tps": 15.89,
+        "first_line": "NEEDLE: N-1-A28C3",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 100.0644,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 21.505,
+            "sampled_peak": 23.285,
+            "end": 22.478
+          },
+          "process_resident_GiB": {
+            "start": 9.587,
+            "sampled_peak": 9.702,
+            "end": 9.388
+          },
+          "system_active_GiB": {
+            "start": 5.624,
+            "sampled_peak": 5.643,
+            "end": 4.918
+          },
+          "system_wired_GiB": {
+            "start": 24.751,
+            "sampled_peak": 26.691,
+            "end": 25.716
+          }
+        }
+      },
+      {
+        "case": "12k-cold-3",
+        "prompt_tokens": 12580,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 46.44,
+        "prefill_tps": 270.87,
+        "decode_tps": 28.26,
+        "first_line": "NEEDLE: N-2-05406",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 82.7142,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 22.478,
+            "sampled_peak": 22.923,
+            "end": 22.213
+          },
+          "process_resident_GiB": {
+            "start": 9.392,
+            "sampled_peak": 9.432,
+            "end": 9.245
+          },
+          "system_active_GiB": {
+            "start": 4.914,
+            "sampled_peak": 5.797,
+            "end": 5.265
+          },
+          "system_wired_GiB": {
+            "start": 25.716,
+            "sampled_peak": 26.149,
+            "end": 25.427
+          }
+        }
+      },
+      {
+        "case": "12k-cold-4",
+        "prompt_tokens": 12579,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 41.59,
+        "prefill_tps": 302.49,
+        "decode_tps": 32.81,
+        "first_line": "NEEDLE: N-3-CCF5F",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 72.8267,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 22.238,
+            "sampled_peak": 22.769,
+            "end": 22.383
+          },
+          "process_resident_GiB": {
+            "start": 9.259,
+            "sampled_peak": 9.654,
+            "end": 9.654
+          },
+          "system_active_GiB": {
+            "start": 5.355,
+            "sampled_peak": 5.689,
+            "end": 5.299
+          },
+          "system_wired_GiB": {
+            "start": 25.228,
+            "sampled_peak": 25.881,
+            "end": 25.269
+          }
+        }
+      },
+      {
+        "case": "12k-cold-5",
+        "prompt_tokens": 12580,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 73.81,
+        "prefill_tps": 170.44,
+        "decode_tps": 22.18,
+        "first_line": "NEEDLE: N-4-1555F",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 120.0839,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 22.387,
+            "sampled_peak": 23.233,
+            "end": 22.514
+          },
+          "process_resident_GiB": {
+            "start": 9.662,
+            "sampled_peak": 9.662,
+            "end": 8.014
+          },
+          "system_active_GiB": {
+            "start": 5.297,
+            "sampled_peak": 5.736,
+            "end": 4.987
+          },
+          "system_wired_GiB": {
+            "start": 25.273,
+            "sampled_peak": 26.68,
+            "end": 26.122
+          }
+        }
+      }
+    ],
+    "twelve_k": {
+      "median_prefill_tps": 302.49,
+      "median_decode_tps": 28.26,
+      "exact_first_lines": 5,
+      "zero_prompt_cache_hits": 5,
+      "overlap_observed_count": 5,
+      "repetitions": 5
+    }
+  },
+  {
+    "file": "candidate-12k-ac.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 5,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 53
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 56
+    },
+    "contexts": [
+      {
+        "case": "12k-cold-1",
+        "prompt_tokens": 12578,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 18.64,
+        "prefill_tps": 674.93,
+        "decode_tps": 45.24,
+        "first_line": "NEEDLE: N-0-723AD",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 41.2959,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 18.763,
+            "sampled_peak": 21.073,
+            "end": 19.742
+          },
+          "process_resident_GiB": {
+            "start": 8.683,
+            "sampled_peak": 8.683,
+            "end": 8.426
+          },
+          "system_active_GiB": {
+            "start": 5.02,
+            "sampled_peak": 6.419,
+            "end": 6.218
+          },
+          "system_wired_GiB": {
+            "start": 24.135,
+            "sampled_peak": 25.889,
+            "end": 23.648
+          }
+        }
+      },
+      {
+        "case": "12k-cold-2",
+        "prompt_tokens": 12577,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 25.97,
+        "prefill_tps": 484.37,
+        "decode_tps": 50.93,
+        "first_line": "NEEDLE: N-1-A21C3",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 46.0853,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 19.764,
+            "sampled_peak": 21.476,
+            "end": 19.75
+          },
+          "process_resident_GiB": {
+            "start": 8.448,
+            "sampled_peak": 8.499,
+            "end": 8.499
+          },
+          "system_active_GiB": {
+            "start": 6.201,
+            "sampled_peak": 6.526,
+            "end": 5.815
+          },
+          "system_wired_GiB": {
+            "start": 23.667,
+            "sampled_peak": 26.577,
+            "end": 24.557
+          }
+        }
+      },
+      {
+        "case": "12k-cold-3",
+        "prompt_tokens": 12579,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 24.03,
+        "prefill_tps": 523.53,
+        "decode_tps": 56.06,
+        "first_line": "NEEDLE: N-2-0F4B6",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 42.309,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 19.767,
+            "sampled_peak": 21.478,
+            "end": 19.637
+          },
+          "process_resident_GiB": {
+            "start": 8.515,
+            "sampled_peak": 8.626,
+            "end": 8.626
+          },
+          "system_active_GiB": {
+            "start": 5.799,
+            "sampled_peak": 6.869,
+            "end": 6.83
+          },
+          "system_wired_GiB": {
+            "start": 24.572,
+            "sampled_peak": 27.57,
+            "end": 23.702
+          }
+        }
+      },
+      {
+        "case": "12k-cold-4",
+        "prompt_tokens": 12578,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 19.69,
+        "prefill_tps": 638.83,
+        "decode_tps": 54.79,
+        "first_line": "NEEDLE: N-3-D5176",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 38.3894,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 19.654,
+            "sampled_peak": 21.332,
+            "end": 19.707
+          },
+          "process_resident_GiB": {
+            "start": 8.644,
+            "sampled_peak": 8.958,
+            "end": 8.958
+          },
+          "system_active_GiB": {
+            "start": 6.84,
+            "sampled_peak": 6.956,
+            "end": 6.777
+          },
+          "system_wired_GiB": {
+            "start": 23.72,
+            "sampled_peak": 25.906,
+            "end": 23.817
+          }
+        }
+      },
+      {
+        "case": "12k-cold-5",
+        "prompt_tokens": 12580,
+        "output_tokens": 1024,
+        "cached_tokens": 0,
+        "ttft_s": 21.91,
+        "prefill_tps": 574.08,
+        "decode_tps": 51.07,
+        "first_line": "NEEDLE: N-4-6603E",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 42.0277,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 19.721,
+            "sampled_peak": 21.494,
+            "end": 19.713
+          },
+          "process_resident_GiB": {
+            "start": 8.973,
+            "sampled_peak": 9.196,
+            "end": 8.894
+          },
+          "system_active_GiB": {
+            "start": 6.766,
+            "sampled_peak": 6.886,
+            "end": 6.207
+          },
+          "system_wired_GiB": {
+            "start": 23.832,
+            "sampled_peak": 26.454,
+            "end": 23.88
+          }
+        }
+      }
+    ],
+    "twelve_k": {
+      "median_prefill_tps": 574.08,
+      "median_decode_tps": 51.07,
+      "exact_first_lines": 5,
+      "zero_prompt_cache_hits": 5,
+      "overlap_observed_count": 0,
+      "repetitions": 5
+    }
+  },
+  {
+    "file": "candidate-context-49k.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 1,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 48
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 50
+    },
+    "contexts": [
+      {
+        "case": "49k-cold",
+        "prompt_tokens": 49263,
+        "output_tokens": 256,
+        "cached_tokens": 0,
+        "ttft_s": 102.27,
+        "prefill_tps": 481.69,
+        "decode_tps": 45.89,
+        "first_line": "NEEDLE: OMEGA-CA3817-42",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 107.8731,
+        "overlap_observed": true,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 21.53,
+            "sampled_peak": 23.427,
+            "end": 21.516
+          },
+          "process_resident_GiB": {
+            "start": 8.221,
+            "sampled_peak": 8.221,
+            "end": 7.566
+          },
+          "system_active_GiB": {
+            "start": 5.697,
+            "sampled_peak": 5.697,
+            "end": 5.289
+          },
+          "system_wired_GiB": {
+            "start": 25.137,
+            "sampled_peak": 28.067,
+            "end": 26.047
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "candidate-context-49k-ac.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 1,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 56
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 57
+    },
+    "contexts": [
+      {
+        "case": "49k-cold",
+        "prompt_tokens": 49264,
+        "output_tokens": 256,
+        "cached_tokens": 0,
+        "ttft_s": 75.4,
+        "prefill_tps": 653.4,
+        "decode_tps": 56.79,
+        "first_line": "NEEDLE: OMEGA-9EFD7E-42",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 79.9901,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 18.73,
+            "sampled_peak": 22.444,
+            "end": 21.624
+          },
+          "process_resident_GiB": {
+            "start": 8.813,
+            "sampled_peak": 8.894,
+            "end": 8.345
+          },
+          "system_active_GiB": {
+            "start": 6.435,
+            "sampled_peak": 6.435,
+            "end": 4.807
+          },
+          "system_wired_GiB": {
+            "start": 22.592,
+            "sampled_peak": 26.986,
+            "end": 25.876
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "candidate-context-118k-ac.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 1,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 57
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 60
+    },
+    "contexts": [
+      {
+        "case": "118k-cold",
+        "prompt_tokens": 118166,
+        "output_tokens": 256,
+        "cached_tokens": 0,
+        "ttft_s": 196.01,
+        "prefill_tps": 602.86,
+        "decode_tps": 53.94,
+        "first_line": "NEEDLE: OMEGA-25850A-42",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 200.8102,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 18.715,
+            "sampled_peak": 25.142,
+            "end": 24.19
+          },
+          "process_resident_GiB": {
+            "start": 8.265,
+            "sampled_peak": 8.826,
+            "end": 8.146
+          },
+          "system_active_GiB": {
+            "start": 5.013,
+            "sampled_peak": 5.245,
+            "end": 4.452
+          },
+          "system_wired_GiB": {
+            "start": 23.03,
+            "sampled_peak": 29.719,
+            "end": 28.556
+          }
+        }
+      }
+    ]
+  },
+  {
+    "file": "candidate-context-235k-ac.jsonl",
+    "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+    "stage": "context",
+    "count": 2,
+    "complete": true,
+    "start_power": {
+      "source": "AC Power",
+      "battery_percent": 60
+    },
+    "end_power": {
+      "source": "AC Power",
+      "battery_percent": 66
+    },
+    "contexts": [
+      {
+        "case": "235k-cold",
+        "prompt_tokens": 235803,
+        "output_tokens": 256,
+        "cached_tokens": 0,
+        "ttft_s": 402.64,
+        "prefill_tps": 585.65,
+        "decode_tps": 48.23,
+        "first_line": "NEEDLE: OMEGA-882693-42",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 408.0309,
+        "overlap_observed": false,
+        "ane_bank_releases": 1,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 18.702,
+            "sampled_peak": 32.467,
+            "end": 29.422
+          },
+          "process_resident_GiB": {
+            "start": 7.824,
+            "sampled_peak": 8.159,
+            "end": 7.195
+          },
+          "system_active_GiB": {
+            "start": 5.355,
+            "sampled_peak": 5.923,
+            "end": 3.601
+          },
+          "system_wired_GiB": {
+            "start": 22.927,
+            "sampled_peak": 36.773,
+            "end": 33.226
+          }
+        }
+      },
+      {
+        "case": "235k-replay",
+        "prompt_tokens": 235803,
+        "output_tokens": 256,
+        "cached_tokens": 235798,
+        "ttft_s": 1.41,
+        "prefill_tps": 3.54,
+        "decode_tps": 52.32,
+        "first_line": "NEEDLE: OMEGA-882693-42",
+        "needle_first_line_exact": true,
+        "cache_test_passed": true,
+        "tier_size_within_32_tokens": true,
+        "http_wall_s": 9.6379,
+        "overlap_observed": false,
+        "ane_bank_releases": 0,
+        "memory": {
+          "guard_ceiling_GiB": {
+            "start": 36.0,
+            "sampled_peak": 36.0,
+            "end": 36.0
+          },
+          "pool_model_memory_GiB": {
+            "start": 18.81,
+            "sampled_peak": 18.81,
+            "end": 18.81
+          },
+          "process_physical_footprint_GiB": {
+            "start": 29.425,
+            "sampled_peak": 29.426,
+            "end": 23.687
+          },
+          "process_resident_GiB": {
+            "start": 7.222,
+            "sampled_peak": 7.262,
+            "end": 7.097
+          },
+          "system_active_GiB": {
+            "start": 3.611,
+            "sampled_peak": 5.138,
+            "end": 5.02
+          },
+          "system_wired_GiB": {
+            "start": 33.229,
+            "sampled_peak": 33.475,
+            "end": 27.589
+          }
+        }
+      }
+    ]
+  }
+]

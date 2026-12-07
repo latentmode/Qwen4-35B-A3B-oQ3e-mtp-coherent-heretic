@@ -1,0 +1,115 @@
+{
+  "aligned": true,
+  "records": [
+    {
+      "case": "code",
+      "rep": 1,
+      "response_id": "chatcmpl-c72fecbb",
+      "engine_index": 1,
+      "output_tokens": 1024,
+      "cycles": 348,
+      "tokens_per_cycle": 2.942528735632184,
+      "accepted_draft_tokens": 674,
+      "proposed_draft_tokens": 814
+    },
+    {
+      "case": "code",
+      "rep": 2,
+      "response_id": "chatcmpl-fa293b67",
+      "engine_index": 2,
+      "output_tokens": 1024,
+      "cycles": 338,
+      "tokens_per_cycle": 3.029585798816568,
+      "accepted_draft_tokens": 684,
+      "proposed_draft_tokens": 830
+    },
+    {
+      "case": "code",
+      "rep": 3,
+      "response_id": "chatcmpl-935b2df5",
+      "engine_index": 3,
+      "output_tokens": 1024,
+      "cycles": 339,
+      "tokens_per_cycle": 3.0206489675516224,
+      "accepted_draft_tokens": 680,
+      "proposed_draft_tokens": 820
+    },
+    {
+      "case": "code",
+      "rep": 4,
+      "response_id": "chatcmpl-b46649d6",
+      "engine_index": 4,
+      "output_tokens": 1024,
+      "cycles": 331,
+      "tokens_per_cycle": 3.093655589123867,
+      "accepted_draft_tokens": 689,
+      "proposed_draft_tokens": 815
+    },
+    {
+      "case": "code",
+      "rep": 5,
+      "response_id": "chatcmpl-f1bdf8a6",
+      "engine_index": 5,
+      "output_tokens": 1024,
+      "cycles": 350,
+      "tokens_per_cycle": 2.9257142857142857,
+      "accepted_draft_tokens": 672,
+      "proposed_draft_tokens": 834
+    },
+    {
+      "case": "prose",
+      "rep": 1,
+      "response_id": "chatcmpl-4baf61d6",
+      "engine_index": 6,
+      "output_tokens": 1024,
+      "cycles": 572,
+      "tokens_per_cycle": 1.7902097902097902,
+      "accepted_draft_tokens": 450,
+      "proposed_draft_tokens": 785
+    },
+    {
+      "case": "prose",
+      "rep": 2,
+      "response_id": "chatcmpl-c70c577b",
+      "engine_index": 7,
+      "output_tokens": 1024,
+      "cycles": 548,
+      "tokens_per_cycle": 1.8686131386861313,
+      "accepted_draft_tokens": 474,
+      "proposed_draft_tokens": 808
+    },
+    {
+      "case": "prose",
+      "rep": 3,
+      "response_id": "chatcmpl-6c183c1c",
+      "engine_index": 8,
+      "output_tokens": 1024,
+      "cycles": 484,
+      "tokens_per_cycle": 2.115702479338843,
+      "accepted_draft_tokens": 538,
+      "proposed_draft_tokens": 853
+    },
+    {
+      "case": "prose",
+      "rep": 4,
+      "response_id": "chatcmpl-ce828597",
+      "engine_index": 9,
+      "output_tokens": 1024,
+      "cycles": 546,
+      "tokens_per_cycle": 1.8754578754578755,
+      "accepted_draft_tokens": 476,
+      "proposed_draft_tokens": 807
+    },
+    {
+      "case": "prose",
+      "rep": 5,
+      "response_id": "chatcmpl-6cbe619d",
+      "engine_index": 10,
+      "output_tokens": 1024,
+      "cycles": 537,
+      "tokens_per_cycle": 1.9068901303538175,
+      "accepted_draft_tokens": 485,
+      "proposed_draft_tokens": 817
+    }
+  ]
+}

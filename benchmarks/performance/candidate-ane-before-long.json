@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-07T07:05:11.413394+00:00",
+  "stage": "12k-in-progress-before-long-context",
+  "ane_prefill_models": [
+    {
+      "attempted": true,
+      "configured": true,
+      "shed": false,
+      "mlp_layers": 40,
+      "gdn_layers": 30,
+      "dual_ane_layers": 40,
+      "resident_programs": 2,
+      "tail_padding_min_tokens": 0,
+      "model_id": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic"
+    }
+  ]
+}

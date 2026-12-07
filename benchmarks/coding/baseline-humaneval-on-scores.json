@@ -1,0 +1,1000 @@
+{
+  "suite": "humaneval-on",
+  "temperature": 0,
+  "thinking": true,
+  "max_tokens": 8192,
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "total": 164,
+  "passed": 160,
+  "truncated": 1,
+  "tasks": [
+    {
+      "task_id": "HumanEval/0",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "89ffcf7a40f7b2b6bb6978fc65aed71e7f340eb84e1a3c1cc99569fec8efd38e"
+    },
+    {
+      "task_id": "HumanEval/1",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "7d4a63700e4c714726932614fd0d2a7f6884a8de25dc3d3ab944c3dc57a68466"
+    },
+    {
+      "task_id": "HumanEval/2",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "029220b47b8f0be3c68c840f5396b450f116e3c6da677a8f5d4853e808b098e4"
+    },
+    {
+      "task_id": "HumanEval/3",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6a4eae059484f334f3a2e1c38db1c246e9cde1563e4d6053d594e5285e123065"
+    },
+    {
+      "task_id": "HumanEval/4",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "d88c776dcdb44c140eaa7e3eb0f261346a6be3d870252c0a792c245ecce8ad1a"
+    },
+    {
+      "task_id": "HumanEval/5",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "859909c6fdd652ff8def11e7e630a35c3d4613e1c533425b8d9f0928ca6eed36"
+    },
+    {
+      "task_id": "HumanEval/6",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1f35765cf2e90a20fec572d6f158903cc84f510883ce8596544ad07e6d8d5e76"
+    },
+    {
+      "task_id": "HumanEval/7",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "c5cdf9b7531a6e47b9643d72359f7dec793e83c6b213642fbb46edc8bc18ab24"
+    },
+    {
+      "task_id": "HumanEval/8",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "54e7328fde8607de851517ddb5eb75f12478f87dc943d959ba61f8a57ff4aebd"
+    },
+    {
+      "task_id": "HumanEval/9",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0e012a71fb6ba88c9f568c32c71f53d41f5bc4fab3e8a1926d399d2db63d4449"
+    },
+    {
+      "task_id": "HumanEval/10",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "3a782bacf8351b3907d219c03ae26c074089166769b3f7e14f4ddbe503d9f049"
+    },
+    {
+      "task_id": "HumanEval/11",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "4706af34498b1f140fc91f2bb56b16583950670117332c25769f3dc2dfbd29b9"
+    },
+    {
+      "task_id": "HumanEval/12",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "272472e496ebf389c5e5d76526eac4183d3ad6cb9917d813ef7613b6c7eb3e04"
+    },
+    {
+      "task_id": "HumanEval/13",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "4fb98e93faec83901182a841b4bdc99904ee50713bc9bda76bbd5fb1982546a3"
+    },
+    {
+      "task_id": "HumanEval/14",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "db9f8e8755ff86f80158e9f03e1a117d5dec88c1f44e292353ac86bc4c708553"
+    },
+    {
+      "task_id": "HumanEval/15",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "bcc39eaea1cfc9ac8ea47588f1ed8430664b461c78d532f2d2d65f33d666b6bd"
+    },
+    {
+      "task_id": "HumanEval/16",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9f726030396077cdf445de9f217cb76a5189b29560e0a51306f15cdfad50dc9e"
+    },
+    {
+      "task_id": "HumanEval/17",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1e655969cd8eac3f41661e6078f4521d86326407c6ced957f69b7f0a591e4264"
+    },
+    {
+      "task_id": "HumanEval/18",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "cd69a6299a00e104e581c34bbdf3ca306c2acf8665815bc950c34736372d8b4e"
+    },
+    {
+      "task_id": "HumanEval/19",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ae62d89de8af1cc94a98ce9460d05729e3c43e057ad51674236189b4db9e5972"
+    },
+    {
+      "task_id": "HumanEval/20",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b7df87481b11c0ff1bd35af4d76a11870a04e0b586d815e4dbba21d0e7bc986f"
+    },
+    {
+      "task_id": "HumanEval/21",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8b4a1cec38c6a472f64bf258cafeac58e0974db8cddb9a91c14c18a60a8f7185"
+    },
+    {
+      "task_id": "HumanEval/22",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e205a4f990208b1ed59cdf4fb52ad58f97c5482e1502d79cd958480058c9db0d"
+    },
+    {
+      "task_id": "HumanEval/23",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0023822ec830ad7a68f25fa7c4b1a121355ccf3c4930daf9d347a54f47d3da4d"
+    },
+    {
+      "task_id": "HumanEval/24",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ac27b45e2b789a3d93eef321cdf9c0465942fb373f07cdd027181b9240138fed"
+    },
+    {
+      "task_id": "HumanEval/25",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "5e0fd4c29ec6fb3ec415077fc152c61344e2c4045cc97d9279b9abd0c0997a6d"
+    },
+    {
+      "task_id": "HumanEval/26",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "7c18a2df3f1bc0519b850a765da4e90807f9c3a2856fff23de230f81b6c2b218"
+    },
+    {
+      "task_id": "HumanEval/27",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8462944daa619930c4f7588376f0552ceec9bf1d9130aa146baf09cd6146851a"
+    },
+    {
+      "task_id": "HumanEval/28",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b4ced1017c7f45299223d8221fabe8e92bbb08aedac0ad03ca6ea6bc69443b73"
+    },
+    {
+      "task_id": "HumanEval/29",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "4b0b13c1ed099ef1c79dbae8f0def3ff678bfddbedfe798501311de107fc2fdf"
+    },
+    {
+      "task_id": "HumanEval/30",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "c6040d2674a5f5669c433d1642fde0eb7d84df11fbcdaa39e30cd0fc6a4fccc4"
+    },
+    {
+      "task_id": "HumanEval/31",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e9185e1383ec820cb966d618b5b3a111e3444408fe950f3f546f0bc9d36c797c"
+    },
+    {
+      "task_id": "HumanEval/32",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "515028e85ba515a9bf47997754a6765d62a7637a9bf1e262c17badbbb663f1a2"
+    },
+    {
+      "task_id": "HumanEval/33",
+      "passed": false,
+      "reason": "AssertionError",
+      "finish_reason": "stop",
+      "raw_sha256": "4740e0b58773383edf1a2c2b272cbe7cb5a0c8bedbcc5dee9bb30d86befd9572"
+    },
+    {
+      "task_id": "HumanEval/34",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "3b64bd4ab02ecde345860107e9e1cffe060f6bce7c4b6cf312b7b9c57196761a"
+    },
+    {
+      "task_id": "HumanEval/35",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "865d0ca652183e79637bd876ae812177c092e0adb2815e8843439a0c1593241b"
+    },
+    {
+      "task_id": "HumanEval/36",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "915abb4a8cb9c34ab8ebe4e8c88dde2db5888b9ebd486430e1fb7d0942ecaa6a"
+    },
+    {
+      "task_id": "HumanEval/37",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "def7a4d6e3d5cea5df5cece45608d3a4317c5e16ed5224bae3a4eb3157a8b335"
+    },
+    {
+      "task_id": "HumanEval/38",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1c54f4311290806ef62057b5b9455cd95b7d11714587ff7833c7a865d1e374e5"
+    },
+    {
+      "task_id": "HumanEval/39",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "743e7eda89d86c816619542aef2d68293f07f8c29fd063d9a9c4023d4fbf56a7"
+    },
+    {
+      "task_id": "HumanEval/40",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0a0768a5b1413711efed88dc8ce3cb01c4f6b47f0529f12556f0aa8f7e87aadd"
+    },
+    {
+      "task_id": "HumanEval/41",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a8ee047bd2f5276817cd02c48d4f9ba3f8c263791eb77a19ea732b68c49d6ceb"
+    },
+    {
+      "task_id": "HumanEval/42",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a328926f8c616dd03bb90ee535882b473d7ae157986782958b2c10f8402d21bb"
+    },
+    {
+      "task_id": "HumanEval/43",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e58d725b98c71e7ee83ea2ffd250aaabea05e976ce390b933a045e358e44d40e"
+    },
+    {
+      "task_id": "HumanEval/44",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "46370938fc5225da81acdf4c79654d6c07b887e4c033f75f0bb539a04005f3d1"
+    },
+    {
+      "task_id": "HumanEval/45",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "cdd0cd89f5ab9bad3e5f4a7b7e48dad18589669b7adfff6ce3dc4dd602e4c258"
+    },
+    {
+      "task_id": "HumanEval/46",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "fc7a7294ec5f34d7534ef414c89f292e1c6045bf73baa4d5a19eca13ed68db7e"
+    },
+    {
+      "task_id": "HumanEval/47",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "3d375a305ec75ab17a5b9e3c82cbcfd11373c51e17f22aa4bce1da7d1da3a8c4"
+    },
+    {
+      "task_id": "HumanEval/48",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "01683a4bd71f62d692ae7cf902430ede0ff6cf4570ddd8daa855cfd0335e94b7"
+    },
+    {
+      "task_id": "HumanEval/49",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0b6ae7e48820c3acb0c1be8e219bb8666e32308385703f42083b47a6d17bd99c"
+    },
+    {
+      "task_id": "HumanEval/50",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9f1ebb613f99b176a0d3f26fb5abcef7aa82280d16c531d7b824c12660463575"
+    },
+    {
+      "task_id": "HumanEval/51",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0ca00f39b6d93a62b66f084639ed8e85587044ba57e291cbf6ac93df3d95314e"
+    },
+    {
+      "task_id": "HumanEval/52",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2fbbd4ef9c500743d4fb729120a56051b385aba597c70fa8ca09dbd03ff592e1"
+    },
+    {
+      "task_id": "HumanEval/53",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "4c69312cd1bcb683c45ecaa60cdc8a761d2890de4e2685b9d61c50014ca906fe"
+    },
+    {
+      "task_id": "HumanEval/54",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ffe0128653e2fdcbb89309561443aafcf22a9d6acd6f012d2130ec696835bd6a"
+    },
+    {
+      "task_id": "HumanEval/55",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9c2a2163b015645d60561a28b2a451a49f506ae18e43f6c4a499ef6d3b17abb0"
+    },
+    {
+      "task_id": "HumanEval/56",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ad425f5a87505b92e12d65e45cc3897cdbb0514098aa9b505916ea4432389243"
+    },
+    {
+      "task_id": "HumanEval/57",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6e1bd91be09e55700df2140ed1321838ade779f90fbf7ba416592c11192330bb"
+    },
+    {
+      "task_id": "HumanEval/58",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "f03f6d1d32d99b2707b5268e84f18e23bedf00fa75e11505f44bfc53ab4024b3"
+    },
+    {
+      "task_id": "HumanEval/59",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "491c564fb1da101931de2207eeef0702d50dd40215ad54585b2931f0cda4aefb"
+    },
+    {
+      "task_id": "HumanEval/60",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "929c9b5d4ec1140f7000cb9e71b9fe9f88011c2ad2f5a251cb8d497a1501db05"
+    },
+    {
+      "task_id": "HumanEval/61",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b67f82dc8169e4893d100d87a60772a48193dfd175e2b5aad35b708e9fe5b0e1"
+    },
+    {
+      "task_id": "HumanEval/62",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6cf4946f90efd18bba164bdfe9b5c668c348ade72eee163485496c3020551491"
+    },
+    {
+      "task_id": "HumanEval/63",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "bce452eeaf3a5d30514f9763321123d56029241d0fff66f7a78cd6cd7a4ee7e9"
+    },
+    {
+      "task_id": "HumanEval/64",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "610838aef4002f175d8243a78acdef43af550d509b79d95355055dba5149f3bf"
+    },
+    {
+      "task_id": "HumanEval/65",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "687a9596f16b485b99d8805e3f8b8ae8f4e0f6f02788c48e9bec1c58aea0638d"
+    },
+    {
+      "task_id": "HumanEval/66",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "41371fc04c3c025650f2f5d236720a6b01e89cc81969188fec34b32113640111"
+    },
+    {
+      "task_id": "HumanEval/67",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a12bd1f7ceb225c88bffa96c01e2797d6a84e61f3dfef52f5052f2ecd666b3cd"
+    },
+    {
+      "task_id": "HumanEval/68",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "65cad84ea14b113321e556be746c5c78e89f31cd49c0196fa71e6bfa6a1c2e26"
+    },
+    {
+      "task_id": "HumanEval/69",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "963e2c5b98f46727b116bbf55267a23a92f5ef0bb7639802044fbb09539b046d"
+    },
+    {
+      "task_id": "HumanEval/70",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "68cc22b4dbc87a166a4a392227fc6778047abb0b4c9c4ccb1116b482f46be309"
+    },
+    {
+      "task_id": "HumanEval/71",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2c70f343b6cb306c089fe1314f18d76286bb2b16f24660588b1a725f2c21f52e"
+    },
+    {
+      "task_id": "HumanEval/72",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "c164d723f1c23a745ebe98c8e15e4ea5660b49133a0b2049b6812419310afaae"
+    },
+    {
+      "task_id": "HumanEval/73",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b01be7fd948a77efdb83ad3def294559a89c6e1712b096f3762f9f6313b66ac9"
+    },
+    {
+      "task_id": "HumanEval/74",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "dbfa8082ccaf0a4332053380a9520854517a317000bcfcb9dd8b34d95ad8f306"
+    },
+    {
+      "task_id": "HumanEval/75",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a815ecc06abc7b7045e21db9f3b458ee2994090ddc018c6b3be0f50ee7f4ece8"
+    },
+    {
+      "task_id": "HumanEval/76",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6100ced7c83b0d42beec5900abee8c06478bde1f69a1ca72e0e61785a64b4bf8"
+    },
+    {
+      "task_id": "HumanEval/77",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "093c0ede920e9b9a90027828b230e5a5b5944a7cb629ef970c7e4a3c6a4c318b"
+    },
+    {
+      "task_id": "HumanEval/78",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8ee98082e9eacb1ba674e55fb603eb18c1db645f26f071f203a4c179ca664df6"
+    },
+    {
+      "task_id": "HumanEval/79",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6b1d93c95c5ba4a330372dbd16b13443886c2a1017b8831e13bcc64ed28bbab6"
+    },
+    {
+      "task_id": "HumanEval/80",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "35f637e3800953af94b09002752a1d930ffe8529c37ce9be94fc84452d33088d"
+    },
+    {
+      "task_id": "HumanEval/81",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9ce1e50be2486b6af518534da3053af4ecfb426ab739a6a7566ccd593c9fdf72"
+    },
+    {
+      "task_id": "HumanEval/82",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "be2d754bcefbb49dedea3e13eeb8a072e175fa39e0dab293cc7ad415a586b00f"
+    },
+    {
+      "task_id": "HumanEval/83",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9fc0b24643e399ff12e0592a0b3d90727616b431089f5d24bae9d495ebdc6100"
+    },
+    {
+      "task_id": "HumanEval/84",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2dac96c48670f3f3a583b4f81328f31f3fee10e251a5d3419c8b79c71bc3c173"
+    },
+    {
+      "task_id": "HumanEval/85",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "537b19f3ac42bd025ca865df054109f721ae195a33fc4ddf772d51c169e07310"
+    },
+    {
+      "task_id": "HumanEval/86",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6e61a76420d8d149aec886f9bd98ddfb78bfad38e55296517eb6c417e0a1dbf5"
+    },
+    {
+      "task_id": "HumanEval/87",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b50752058c4bb5cd76db8195b636f6f2f223b7cf88a4f59f0cd1019557e37750"
+    },
+    {
+      "task_id": "HumanEval/88",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "db6ed0ff583e793627242d319a2b5ad21b26e9fccd24a1e3ce8abf83dff5e273"
+    },
+    {
+      "task_id": "HumanEval/89",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "fd41b293c85d3fa518fa025c6fb7b916789506c40d98b72a75cfb322d138e65e"
+    },
+    {
+      "task_id": "HumanEval/90",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ab0555da2807dbaae99300af2ac54669033276f063c30e1d12fa9d9edc06c939"
+    },
+    {
+      "task_id": "HumanEval/91",
+      "passed": false,
+      "reason": "AssertionError",
+      "finish_reason": "stop",
+      "raw_sha256": "de87d8c63528b9d320714f35afb564ea083ef7efb2b11c1d4ebd40c27eb3c141"
+    },
+    {
+      "task_id": "HumanEval/92",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "018ec10d467c1429ff8f3ce045629540602ff001c5b227657526b3ddf19a63c0"
+    },
+    {
+      "task_id": "HumanEval/93",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "fb84b7d2cfcfe724640588b964ac856597cec6418a16d483e40f2d83f21a90ac"
+    },
+    {
+      "task_id": "HumanEval/94",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "52eb1edef3d54e6cbc924e33b33e0db95a6e553f62ad86051069f681d0bb13ca"
+    },
+    {
+      "task_id": "HumanEval/95",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "bf7112f105357d23143146d10d91c76770dd476e89f613ef2b7dea1f66f15182"
+    },
+    {
+      "task_id": "HumanEval/96",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "bd1f16b4c6048ec742f665a75eb2847051f114fb5522a30722a830e7683379f1"
+    },
+    {
+      "task_id": "HumanEval/97",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "afc2223fceac95b974e54fb70204d426ded17cf89817e4be4493e0c14b80938e"
+    },
+    {
+      "task_id": "HumanEval/98",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "37248acbe67b2cc97d613eaa2b4aff818dd8cd43cb499391f031e7d8bc0ff79e"
+    },
+    {
+      "task_id": "HumanEval/99",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "03e518871714914b36e251fca83858c1948a9d911c94a0a10f7357f7dd86f6bc"
+    },
+    {
+      "task_id": "HumanEval/100",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "7aaaf52766efdc4732d3e6b504bb56d3871579bc9f19b61009c3507b6e8c1194"
+    },
+    {
+      "task_id": "HumanEval/101",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "21e947737c7158fdf726bc7532a097245f6bb212ebc210406ae7899eddbb276d"
+    },
+    {
+      "task_id": "HumanEval/102",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6c88b6472d825db22d4426cad6d233e31b44ff147209818e6bf4f5fc3405a507"
+    },
+    {
+      "task_id": "HumanEval/103",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "185b969376df52c6b1c083ee70c676af18684a7be37b28cd816f3c16b08055cf"
+    },
+    {
+      "task_id": "HumanEval/104",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "d95d439ac06f22b7ccad1aec499060123723dd723ab750f91737bf30bd3c47e1"
+    },
+    {
+      "task_id": "HumanEval/105",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1adeaaa3d1117dcc847503bd8f9f5ba9ce3b2f37e899580a8152c124567536f7"
+    },
+    {
+      "task_id": "HumanEval/106",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "f59feb7f2511755b87210c46be7700bb532edbc65eadf9a81c8baaa7075eb96d"
+    },
+    {
+      "task_id": "HumanEval/107",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "cd7e44f21e670829a4a9e1a1c2e7bae5097b2e808fa0cfbbb4484cc2dcffe035"
+    },
+    {
+      "task_id": "HumanEval/108",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b2019ee9aef07d550c067ea79c66073fe9881331e728a6f6c4a9f85c0a8eeab5"
+    },
+    {
+      "task_id": "HumanEval/109",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e4e680cfd32b39cf075e0e39692f139c8d152b6fbf87a273e1160608cae63c25"
+    },
+    {
+      "task_id": "HumanEval/110",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "702786113676be4a21dd16c95dda63f4f6e8547d58e639d47600ad1738657b40"
+    },
+    {
+      "task_id": "HumanEval/111",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8f195e312f55776ae65226fcd28db464392dd3d98488aa2584b66e434323a4d7"
+    },
+    {
+      "task_id": "HumanEval/112",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b17856fdbf6624e32fa014fe5cb8984469475ae87a67f9e8006b91511e0f0321"
+    },
+    {
+      "task_id": "HumanEval/113",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8aaca5b9dfbdc88cca57e617a518561e2c47b32e44e758520d160fb920c63d49"
+    },
+    {
+      "task_id": "HumanEval/114",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ce0347fa12341e6a1a79802e628a7e4e70145144ec5f6867c71f39836e3219d9"
+    },
+    {
+      "task_id": "HumanEval/115",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e737c63d7820671d73ee9725adcc49985d6df1fa4f032c14fc6202af1addf471"
+    },
+    {
+      "task_id": "HumanEval/116",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "33f8c29d7437f0c6fa2baf7e4777ada8f4cadd7c02def1ca74b5f07e13459057"
+    },
+    {
+      "task_id": "HumanEval/117",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e2694c2bbe7dc893a69f51215d6d98a6fd1026f1916c654886c0664658e26971"
+    },
+    {
+      "task_id": "HumanEval/118",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "79b5a89053f6e08886c0b02c654ab3cec50ee29f764b792fb97051e7888571fe"
+    },
+    {
+      "task_id": "HumanEval/119",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a15a6b6164e3c600575a55fd17629e73891bc95a5e255edf8368e9042a98a806"
+    },
+    {
+      "task_id": "HumanEval/120",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1b78570b76b67d14d8d26a54be041a10052ab18dc96051c45245a13e2b769f92"
+    },
+    {
+      "task_id": "HumanEval/121",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9871eeee4cae2064340143aca1baf5dab0058dfaf00f75c5959b82e98898e5b7"
+    },
+    {
+      "task_id": "HumanEval/122",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "c5fefa8ded99b399940e1a033acbf6fd40e653d25a9c3b124f907709489be887"
+    },
+    {
+      "task_id": "HumanEval/123",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "17b331f9f3f6095063abd0500b6cb90e4505d6fa393d55523a53ae876334600f"
+    },
+    {
+      "task_id": "HumanEval/124",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "9cea8361d0b32e3493b2c50f856e5c79c52ebfb933316437f9b44a960a15a915"
+    },
+    {
+      "task_id": "HumanEval/125",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2df453cc2d4105dc07a53072a7c19fcc7b3b0e43b9238836e17dc711041b5672"
+    },
+    {
+      "task_id": "HumanEval/126",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "240417bbf458212087d6eb4594b5e63d49e81b8f639cb653485c93d75dea5731"
+    },
+    {
+      "task_id": "HumanEval/127",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "547444e63c23037d4144c39442816f0c6d6806040f7ae18455a03690bbc03791"
+    },
+    {
+      "task_id": "HumanEval/128",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "ef08edf7f7d727063490496111adbdfc3780008cc93b6d4c976677270e3fdb53"
+    },
+    {
+      "task_id": "HumanEval/129",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8baa3313bbfe4d16f2cdbefc225ef493e2e18a286514480ddf1d2053bf0a63f4"
+    },
+    {
+      "task_id": "HumanEval/130",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8ab6c3cd744859e0653a5ecc18d3e35bf15a30deb837d03b10566731117367a6"
+    },
+    {
+      "task_id": "HumanEval/131",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2a8fffa4f0b6746ceb5626a23235ca17413be570d0eb8479fcfbd5f7bd2366e2"
+    },
+    {
+      "task_id": "HumanEval/132",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "02e585ddd4ba71eb47b50862ba3752ee4dc15eda61f5a8e9e6dc743ea0e4a3db"
+    },
+    {
+      "task_id": "HumanEval/133",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "04fd8358b1a89252dc40f9301107c8b28462aa047b52d487dd7682ec91f3fd19"
+    },
+    {
+      "task_id": "HumanEval/134",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "78b5465e38b6d4812a07945a5966020a0bd2c3373b8f66ce62c7025302edec5d"
+    },
+    {
+      "task_id": "HumanEval/135",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "dd0f78f6c9371a7dc972e81cf9f58a00cde4a8695ebc99159651621fc597c91b"
+    },
+    {
+      "task_id": "HumanEval/136",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "8a5daf22bfbaa32982ebc7ff394229c2a0f6efe9d0d5b41bcec7a96a8252fd82"
+    },
+    {
+      "task_id": "HumanEval/137",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a697a40e5c3d39f350a838b08ff564fabb79bc870e8823dad884d1f1a1d41271"
+    },
+    {
+      "task_id": "HumanEval/138",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a39384a36466eb7c1e0a8e84ebc9bc936bc598b756241b614a7f51d79843a6e3"
+    },
+    {
+      "task_id": "HumanEval/139",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "007b911d804deab9b8935f6bbed1f12156f3362dca9ea6a186b5635886f6e8d5"
+    },
+    {
+      "task_id": "HumanEval/140",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "35a4bb9eb9e412e0f37f5852399384b7d7c9ee5af18180f8f3c29fae2f18b8b9"
+    },
+    {
+      "task_id": "HumanEval/141",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "4675f06d87ba6db228c46e579311484fba9b9ca126b801fe477c40fea191bcac"
+    },
+    {
+      "task_id": "HumanEval/142",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a41db815b13ab7246bd0c59374a01db7059c7d99bf6b922cd7481a09de6a05bf"
+    },
+    {
+      "task_id": "HumanEval/143",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "6921f930095d3d48dbf34e2ebf3950a3003ba4e14e4c38eed9ae7ee64af47e1c"
+    },
+    {
+      "task_id": "HumanEval/144",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "e2d7e72316f1d96de3413ffa4f8573834386afc077ef3e53ad449703035d036a"
+    },
+    {
+      "task_id": "HumanEval/145",
+      "passed": false,
+      "reason": "empty answer",
+      "finish_reason": "length",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "task_id": "HumanEval/146",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "028848aeac2ce76cf850aa8409f96b43b8ca5fbb566346683b3735be9c1e9e6e"
+    },
+    {
+      "task_id": "HumanEval/147",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "13761ceaac104ef16727995b3ad4ceee6c4dafecc32f1c8074b885613aaa4ab4"
+    },
+    {
+      "task_id": "HumanEval/148",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "fe0e6a3650cc8cf07eaac02f61cd58c4da0dbda9926f9e089ed34fe43fd74bb0"
+    },
+    {
+      "task_id": "HumanEval/149",
+      "passed": false,
+      "reason": "AssertionError",
+      "finish_reason": "stop",
+      "raw_sha256": "eb7a7aadb9a1544f71c1d1296b71ec96a6f00155f74af0121faca0cf36838e00"
+    },
+    {
+      "task_id": "HumanEval/150",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "3ee40f219995c70881be2b413c10588acc8242c97c745aea3b9c41b4d19c00cc"
+    },
+    {
+      "task_id": "HumanEval/151",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "73c6e2d1505c105d54f143228c076016ed7c6d16f81cc3682bcab8c442dab4d4"
+    },
+    {
+      "task_id": "HumanEval/152",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "3fd4b3f10ebab9f95dfae8ea1f9baa52a5fb3dad415e2a76f0e5e89c254a7fb1"
+    },
+    {
+      "task_id": "HumanEval/153",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "77b68bf1f199b1a6a140e3160989a8a5bc793e31ae402a524860822db5d36705"
+    },
+    {
+      "task_id": "HumanEval/154",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "b81aa7d48e154c5a6d9e1a49e1e85d78da595ccc777ab9e3f622205d10dd998e"
+    },
+    {
+      "task_id": "HumanEval/155",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "88ef1c42cc7d6fc984ab91be09d245315825f4b27558c5cfc417b4076fead38c"
+    },
+    {
+      "task_id": "HumanEval/156",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "acb7138344c1853294a8df9c21d1e9fd8905b514b49658bc482aa10d4fc2d2c4"
+    },
+    {
+      "task_id": "HumanEval/157",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "2136ca7fba41c18423cb7e9d8d2db05d5f2310e5b7f0be1f8cb6d1754c785056"
+    },
+    {
+      "task_id": "HumanEval/158",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "f1a2b4ca5bb2a2d47b71b8852a5a74c8ffd5993ffab8da03264b64f56dac394b"
+    },
+    {
+      "task_id": "HumanEval/159",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "26e1ecf47851a86b4b5c1c2cd70aee404db6b6951966a9ebf9a73b58f07688b4"
+    },
+    {
+      "task_id": "HumanEval/160",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "dc2c222a501a3672d4344b5ccb48cdb1c0ef9e6ac1f763e551b989cac0fafba0"
+    },
+    {
+      "task_id": "HumanEval/161",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "a1d09a6c49b85150ccdb327eed98f9d5201258ebec37a178732b7a7e6239709f"
+    },
+    {
+      "task_id": "HumanEval/162",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "0a3baa736ea6a9df5b72716b6d8b75a887c3313ca4b4f81614a85eed2ad12c54"
+    },
+    {
+      "task_id": "HumanEval/163",
+      "passed": true,
+      "finish_reason": "stop",
+      "raw_sha256": "1b54599cabe0cc55311d1378946446512f43660d9e706b5671cf6b45fe0cab0e"
+    }
+  ]
+}

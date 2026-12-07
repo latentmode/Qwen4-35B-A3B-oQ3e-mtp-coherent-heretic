@@ -1,0 +1,27 @@
+{
+  "dataset_sha256": "a9e7d97ea3d65976949ff2addf9fcb5a37ce2fb9e0d630289eeff3993beacfac",
+  "suite": "humaneval-off",
+  "thinking": false,
+  "temperature": 0,
+  "max_tokens": 1024,
+  "total": 164,
+  "coherent_pass": 153,
+  "candidate_pass": 152,
+  "coherent_truncated": 0,
+  "candidate_truncated": 0,
+  "delta_percentage_points": -0.6097560975609756,
+  "coherent_only_passed": [
+    "HumanEval/32",
+    "HumanEval/69",
+    "HumanEval/81",
+    "HumanEval/93",
+    "HumanEval/129"
+  ],
+  "candidate_only_passed": [
+    "HumanEval/102",
+    "HumanEval/120",
+    "HumanEval/130",
+    "HumanEval/151"
+  ],
+  "paired_McNemar_exact_p": 1.0
+}

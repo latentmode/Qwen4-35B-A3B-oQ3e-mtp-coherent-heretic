@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "tensor_count": 3260,
+  "edited_projections": 31,
+  "edited_tensor_components": 93,
+  "identical_tensor_counts": {
+    "PLE": 398,
+    "other": 2000,
+    "vision": 333,
+    "MTP": 76,
+    "routed_experts": 360
+  },
+  "coherent_group_counts": {
+    "GDN": 30,
+    "HC": 80,
+    "QSA": 10
+  },
+  "identical_runtime_assets": 16,
+  "shards": {
+    "model-00001-of-00007.safetensors": {
+      "original_sha256": "d749c002f404a445dbd02fcdd0de66b3511291c625665106d76769b2c1ed881a",
+      "variant_sha256": "d749c002f404a445dbd02fcdd0de66b3511291c625665106d76769b2c1ed881a",
+      "bytes": 5000135784,
+      "tensor_count": 150
+    },
+    "model-00002-of-00007.safetensors": {
+      "original_sha256": "9c2b2d23c48f885b2bb222a4fffdb5ccd239e52582b7fd2ec815a3d6c2d545ec",
+      "variant_sha256": "9c2b2d23c48f885b2bb222a4fffdb5ccd239e52582b7fd2ec815a3d6c2d545ec",
+      "bytes": 5000135846,
+      "tensor_count": 150
+    },
+    "model-00003-of-00007.safetensors": {
+      "original_sha256": "21973234b430460dd8b1b0d0ace3f1707458345916254c94fe0d07d2daa749aa",
+      "variant_sha256": "db7e3313f56f11ec96d9d090a7ae6f5fb3a40456d91eb1f3d86841c76fdec209",
+      "bytes": 5001137317,
+      "tensor_count": 987
+    },
+    "model-00004-of-00007.safetensors": {
+      "original_sha256": "7587399539461c01567fc707e145f15e39690c0e82c8c34319474cb5a18dea28",
+      "variant_sha256": "33217f3dff0d88f966f4b6e18028159f70d39e1c66952d8891b364d55c7183bd",
+      "bytes": 5057124726,
+      "tensor_count": 1688
+    },
+    "model-00005-of-00007.safetensors": {
+      "original_sha256": "75df62418ada10fc2be169dcfbc6aa3162eb45ea1e0f40bceef7b0c4c1020959",
+      "variant_sha256": "75df62418ada10fc2be169dcfbc6aa3162eb45ea1e0f40bceef7b0c4c1020959",
+      "bytes": 5049960202,
+      "tensor_count": 129
+    },
+    "model-00006-of-00007.safetensors": {
+      "original_sha256": "cb5ff60af753c53c75a38c2379858dd4525dac76d8cec7847277b983535a99a6",
+      "variant_sha256": "cb5ff60af753c53c75a38c2379858dd4525dac76d8cec7847277b983535a99a6",
+      "bytes": 5049960210,
+      "tensor_count": 129
+    },
+    "model-00007-of-00007.safetensors": {
+      "original_sha256": "b85d48d0e5a29a52a798afd0b3d861b5767b042157e70c9d0771479652b1f27f",
+      "variant_sha256": "b85d48d0e5a29a52a798afd0b3d861b5767b042157e70c9d0771479652b1f27f",
+      "bytes": 1157631536,
+      "tensor_count": 27
+    }
+  }
+}

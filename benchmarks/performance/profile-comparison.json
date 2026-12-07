@@ -1,0 +1,28 @@
+{
+  "measured_utc": "2026-12-07T07:21:46.721908+00:00",
+  "os": "27.0",
+  "baseline": "Qwen4-35B-A3B-oQ3e-mtp-coherent",
+  "candidate": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+  "differing_stored_profile_fields": [
+    "is_default"
+  ],
+  "common_selected_settings": {
+    "qwen4_ple_ssd_offload": true,
+    "dflash_enabled": true,
+    "dflash_block_size": 4,
+    "dflash_draft_quant_enabled": true,
+    "dflash_draft_quant_weight_bits": 4,
+    "dflash_draft_quant_group_size": 64,
+    "dflash_verify_mode": "adaptive",
+    "qwen35_ane_prefill_enabled": true,
+    "qwen35_ane_prefill_max_layers": 64,
+    "qwen35_ane_prefill_gdn_max_layers": 48,
+    "vlm_mtp_enabled": false
+  },
+  "draft_model_folder": "RadixArk--Qwen4-35B-A3B-Dflash2",
+  "wired_limit_mib_setting": "0",
+  "pmset_power_mode_raw": {
+    "Battery Power": 0,
+    "AC Power": 2
+  }
+}

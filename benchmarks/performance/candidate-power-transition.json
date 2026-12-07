@@ -1,0 +1,7 @@
+{
+  "observed_utc": "2026-12-07T07:10:58.563463+00:00",
+  "stage": "12k",
+  "source": "AC Power",
+  "complete_12k_records_observed": 4,
+  "precision": "First observation after transition; exact plug-in time was not measured."
+}

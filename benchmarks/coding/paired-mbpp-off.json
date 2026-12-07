@@ -1,0 +1,30 @@
+{
+  "dataset_sha256": "d2b493742690b8174f35e677396223e5ed74d57be38abdbec1a9a1a780e0f82b",
+  "suite": "mbpp-off",
+  "thinking": false,
+  "temperature": 0,
+  "max_tokens": 1024,
+  "total": 150,
+  "coherent_pass": 104,
+  "candidate_pass": 106,
+  "coherent_truncated": 2,
+  "candidate_truncated": 0,
+  "delta_percentage_points": 1.3333333333333333,
+  "coherent_only_passed": [
+    34,
+    63,
+    83,
+    125,
+    149
+  ],
+  "candidate_only_passed": [
+    13,
+    35,
+    44,
+    50,
+    92,
+    138,
+    157
+  ],
+  "paired_McNemar_exact_p": 0.7744140625
+}

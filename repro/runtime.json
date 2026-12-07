@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "model": "MacBook Pro",
+    "chip": "Apple M4 Pro",
+    "gpu_cores": 20,
+    "unified_memory_gib": 48
+  },
+  "software": {
+    "macos": "27.0",
+    "omlx_commit": "7ddbe4bc0b529c7bb52d184f2b1f34e6c262598f",
+    "mlx": "0.32.5",
+    "mlx_lm": "0.32.3.dev8+g0d4d3d04f",
+    "mlx_vlm": "0.8.1",
+    "transformers": "5.25.1"
+  },
+  "os_wired_limit_mb": 0,
+  "global_memory_settings": {
+    "prefill_memory_guard": true,
+    "memory_guard_tier": "custom",
+    "memory_guard_custom_ceiling_gb": 36.0
+  },
+  "model_id": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+  "model_settings": {
+    "qwen4_ple_ssd_offload": true,
+    "qwen35_ane_prefill_enabled": true,
+    "qwen35_ane_prefill_sequence_length": 2048,
+    "dflash_enabled": true,
+    "dflash_draft_quant_enabled": true,
+    "dflash_draft_quant_weight_bits": 4,
+    "dflash_draft_quant_group_size": 64,
+    "dflash_block_size": 4,
+    "dflash_verify_mode": "adaptive"
+  },
+  "drafter_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "open_code_limits": {
+    "context": 240000,
+    "output": 32768
+  },
+  "note": "Selected settings on the benchmark server. Set dflash_draft_model to the local directory containing the drafter.",
+  "drafter_weights_sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+  "drafter_revision_matching_weights": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+}

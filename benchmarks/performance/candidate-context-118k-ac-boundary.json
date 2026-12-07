@@ -1,0 +1,33 @@
+{
+  "model": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic",
+  "quiet_boundary_observed": true,
+  "samples": [
+    {
+      "elapsed_s": 0.028,
+      "active": 0,
+      "waiting": 0
+    },
+    {
+      "elapsed_s": 2.036,
+      "active": 0,
+      "waiting": 0
+    },
+    {
+      "elapsed_s": 4.043,
+      "active": 0,
+      "waiting": 0
+    }
+  ],
+  "candidate_ane_state": {
+    "attempted": true,
+    "configured": true,
+    "shed": false,
+    "mlp_layers": 40,
+    "gdn_layers": 30,
+    "dual_ane_layers": 40,
+    "resident_programs": 2,
+    "tail_padding_min_tokens": 0,
+    "model_id": "Qwen4-35B-A3B-oQ3e-mtp-coherent-heretic"
+  },
+  "completed_utc": "2026-12-07T07:21:11.186700+00:00"
+}
